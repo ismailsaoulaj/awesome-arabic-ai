@@ -43,6 +43,7 @@
 - [Aladhan MCP](https://github.com/thefirstmcp/aladhan-mcp) - خادم MCP لحساب مواقيت الصلاة وتحويل التواريخ الهجرية عبر واجهة برمجة تطبيقات Aladhan.
 - [Arabic Scholar MCP](https://github.com/EngDawood/arabic-scholar-mcp-server) - خادم MCP للبحث في الأبحاث والرسائل العلمية العربية عبر مستودعات أكاديمية إقليمية.
 - [DataSaudi MCP](https://github.com/mohsinmshabbir/datasaudi-mcp) - خادم MCP للاستعلام باللغة العربية عن المؤشرات الاقتصادية وبيانات الإحصاء المفتوحة في المملكة العربية السعودية.
+- [HumanPen MCP](https://github.com/humanpen/humanpen-mcp) - خادم MCP لإعادة كتابة ملفات .docx/.pptx في مكانها (بما فيها العربية) مع الحفاظ على التنسيق والجداول والاستشهادات والصيغ.
 - [IslamQA MCP](https://github.com/ovehbe/islamqa-mcp) - خادم MCP يتيح الاستعلام والبحث الموثق في أرشيف الفتاوى باللغتين العربية والإنجليزية.
 - [Quran MCP](https://github.com/quran/quran-mcp) - خادم بروتوكول سياق النماذج الرسمي من Quran.com للوصول إلى النص القرآني والترجمات المعتمدة.
 - [Tafsir MCP](https://github.com/tafsircenter/tafsir-mcp) - خادم MCP علمي معتمد من مركز تفسير يوفر نصوص القرآن وتفاسيره الكلاسيكية وتحليلاً لغوياً للجذور.

@@ -43,6 +43,7 @@ A curated index of Arabic artificial intelligence tools, MCP servers, and workfl
 - [Aladhan MCP](https://github.com/thefirstmcp/aladhan-mcp) - MCP server providing prayer times and Hijri calendar conversions via the Aladhan API.
 - [Arabic Scholar MCP](https://github.com/EngDawood/arabic-scholar-mcp-server) - MCP server for searching Arabic academic research and dissertations across regional repositories.
 - [DataSaudi MCP](https://github.com/mohsinmshabbir/datasaudi-mcp) - Model Context Protocol server for querying official Saudi economic indicators and open data statistics in Arabic.
+- [HumanPen MCP](https://github.com/humanpen/humanpen-mcp) - MCP server for in-place .docx/.pptx rewriting (incl. Arabic), preserving formatting, tables, citations, and formulas.
 - [IslamQA MCP](https://github.com/ovehbe/islamqa-mcp) - MCP server and data pipeline for querying bilingual fatwa archives with citation tracking.
 - [Quran MCP](https://github.com/quran/quran-mcp) - Official Model Context Protocol server by Quran.com providing structured access to Quranic text and verified translations.
 - [Tafsir MCP](https://github.com/tafsircenter/tafsir-mcp) - Scholarly MCP server providing verified Quranic text, classical tafsirs, and root-level linguistic analysis.
